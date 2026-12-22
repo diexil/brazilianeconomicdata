@@ -1,0 +1,6 @@
+series_id,name,frequency,unit,active
+432,selic_target,daily,percent_year,true
+11,selic_effective,business_daily,percent_day,true
+1,usd_brl,business_daily,brl,true
+12,cdi,business_daily,percent_day,true
+433,ipca,monthly,percent_month,true
