@@ -1,0 +1,3 @@
+series_id,name,frequency,unit,active
+432,selic_target,daily,percent_year,true
+11,selic_effective,business_day,percent_day,true
