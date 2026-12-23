@@ -87,7 +87,7 @@ def check_indicators(indicators):
 def main():
 
     if len(sys.argv) < 3:
-        print("Usage: python hi.py bucket_name blob_name")
+        print("Usage: python config.py bucket_name blob_name")
         sys.exit(1)
 
     content = read_blob(sys.argv[2], sys.argv[1])

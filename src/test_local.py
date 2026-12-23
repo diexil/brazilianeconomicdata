@@ -1,6 +1,6 @@
 import sys
 from pathlib import Path
-from hi import parse_indicators, check_indicators
+from config import parse_indicators, check_indicators
 
 content = Path(sys.argv[1]).read_text(encoding="utf-8")
 
